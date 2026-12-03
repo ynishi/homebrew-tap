@@ -1,25 +1,25 @@
 class NoteletMcp < Formula
   desc "Thin hosted Markdown note store for coding agents over MCP: Postgres, bearer auth, optimistic locking"
   homepage "https://github.com/ynishi/notelet"
-  version "0.10.0"
+  version "0.10.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishi/notelet/releases/download/v0.10.0/notelet-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "56f1370b2fe4e18492a078d60a361951f4d845e29573fbe45b3d31f770512a4f"
+      url "https://github.com/ynishi/notelet/releases/download/v0.10.1/notelet-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "c6f3b2a1da8ef208d8d6da9bfdf070a28f4cb7882bd4b1121ae3fbef6ea7f97a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishi/notelet/releases/download/v0.10.0/notelet-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "1720ab4d899a9abc588018015e436af1dcd047b28eb350ef3dd09d1d0e60f21b"
+      url "https://github.com/ynishi/notelet/releases/download/v0.10.1/notelet-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "6a5b4c13b357060ebdf346760e70c1d6e34fb3ca0c73feb00819729cf0b68356"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishi/notelet/releases/download/v0.10.0/notelet-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3addf6d039f94df4c10f5392fbb25a42533279039366e439de477bff9b59cd99"
+      url "https://github.com/ynishi/notelet/releases/download/v0.10.1/notelet-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "693be31d2b4d803d1146e2335fbe9e41399ebc0c1d32744411f04b18da7bdbd4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishi/notelet/releases/download/v0.10.0/notelet-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "101f8aa85473baf8466ebdfabc4ac1d6fa0ad737afd066b85978eb028a62cc58"
+      url "https://github.com/ynishi/notelet/releases/download/v0.10.1/notelet-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e7e97a444498312abd1844be1578ddd591077997825c5db06e629b2a6827d61b"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
