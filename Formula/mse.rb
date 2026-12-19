@@ -1,25 +1,25 @@
 class Mse < Formula
   desc "Command line interface for mlua-swarm (mse binary with serve / mcp subcommands)."
   homepage "https://github.com/ynishi/mlua-swarm"
-  version "0.32.1"
+  version "0.32.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.1/mlua-swarm-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2f85a7da02f499930c4a4c742234fc1a5e70a205938c2059bc6a1fa721c494dc"
+      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.2/mlua-swarm-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "89585031e04644ac8c4a67d8a4004af536c642f3224f062b30d1ae9d28aae80c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.1/mlua-swarm-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "8cf3bb0bb73e40d4ac9b96fe646ba2a17134b94bec785c9468f228a5f57fc9f3"
+      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.2/mlua-swarm-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "586bb1946548f3e80e2f7cb5a611d603149efe04299441f29d07d7c6dbea0e6a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.1/mlua-swarm-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a938d0d50f66d193ea2da958921adfc6d1806e01964e4ab8cc64ad76069dfa4c"
+      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.2/mlua-swarm-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8546582c0e970ce51f44afd2a5fd83578afe334225b157e31261ee5dbdd2657f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.1/mlua-swarm-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9dd08d61b16d3c14acff7bf9f0678e12ac4e66d1579e330d867faa3247363d94"
+      url "https://github.com/ynishi/mlua-swarm/releases/download/v0.32.2/mlua-swarm-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b84426accdb9831574e9df5a9dcf2e4b948b092344aaf6851f2821c76689c838"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
